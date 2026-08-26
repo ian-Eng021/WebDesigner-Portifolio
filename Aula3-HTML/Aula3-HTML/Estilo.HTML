@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moda e Esporte</title>
+</head>
+<body>
+    <h1>Formúlario de Estilo e Esporte</h1>
+    <p>Responda para ajudar o Mapeamento de Tendências Urbanas </p>
+     <p>
+        <a href="Index.HTML">🏠 Inicio/Textos</a> |
+        <a href="cultura.html">🎶Música e Culinária</a> |
+        <a href="estilo.HTML">👢Moda e Esporte</a>
+    </p>
+    <hr>
+    
+    <form oninput="ResultadosNota.value=notaEstilo.value">
+        <p>
+            <label for="nome"> Nome Completo:</label>
+            <input type="text"id="nome" name="nome" placeholder="Ex.mc Kevin">
+        </p>
+        <p>
+            <label for="email"> Email:</label>
+            <input type="email"id="email" name="email" placeholder="EX:marcelingoodnight@gmail.com">
+        </p>
+        <p>
+            <label for="Data-Nasc"> Data de Nascimento:</label>
+            <input type="date,"id="Data-Nasc" name="Data-Nasc">
+        </p>
+        <p>
+            <label>Quais Esportes e lazer você pratica?(Marcar quantos quiser)</label>
+            <input type="checkbox"id="esp1" name="Esportes" value="Futebol">
+            <label for="esp1">Futebol de Várzea</label><br>
+            <input type="checkbox"id="esp2" name="Esportes" value="Skate">
+            <label for="esp2">Skate / Patins</label> <br>
+            <input type="checkbox"id="esp3" name="Esportes" value="Basquete">
+            <label for="esp3">Basquete de Rua</label><br>
+            <input type="checkbox"id="esp4" name="Esportes" value="Futsal">
+            <label for="esp4">Futsal</label><br>
+            
+        </p>
+        <p>
+            <label for="marca">Qual marca de roupa ou tênis que você gosta?</label><br><br>
+            <input list="Marcas"id="marca" name="marca" placeholder="Digite ou Selecione">
+        </p>
+        <datalist id="Marcas"></datalist>
+        <option value="nike"></option>
+        <option value="adidas"></option>
+        <option value="Puma"></option>
+        <option value="Centauro"></option>
+        <option value="Olympicos"></option>
+
+        <p>
+            <label for="Instituição">Onde você foca seus estudos atualmente?</label>
+            <select id="Instituição" name="Instituição"></select>
+            <optgroup label="Ensino Técnico Regular"></optgroup>
+            <option value="Escola-Pública">Escola Estadual</option>
+            <option value="Escola-Particular">Escola Privada</option>
+            <option value="ETEC">ETEC</option>
+            <option value="Inglês ou Espanhol">Inglês ou Espanhol</option>
+        </p>
+        
+    </form>
+
+</body>
+</html>
