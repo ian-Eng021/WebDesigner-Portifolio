@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle Financeiro</title>
+    <!--Será adicionado na próxima aula o Arquivo de CSS-->
+</head>
+<body>
+    <header>
+        <h1>Painel Financeiro</h1>
+        <p>Meu Controle Financeiro Pessoal</p>
+
+        <nav aria-label="navegação principal">
+            <ul>
+                <li><a href="#resumo">Resumo</a></li>
+                <li><a href="#graficos">Gráficos</a></li>
+                <li><a href="#contas">Contas a Pagar e Receber</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="resumo" aria-labelledby="resumo-titulo">
+            <h2 id="resumo-titulo">Indicadores Financeiros</h2>
+        <details open>
+            <summary>Saldo em Caixa</summary>
+            <p>R$ 3000,00</p>
+        </details>
+        <details open>
+            <summary>Despesa do Mês</summary>
+            <p>R$ 3000,00</p>
+        </details>
+        <details open>
+            <summary>Lucro Liquido</summary>
+            <p>R$ 3000,00</p>
+            </details>
+        </section>
+        <section id="graficos" aria-labelledby="grafico-titulo">
+            <h2 id="grafico-titulo"></h2>
+            <figure>
+                <figcaption>Receitas x Despesas</figcaption>
+                <p>[Espaço reservado para grafíco de linha]</p>
+            </figure>
+            <figure>
+                <figcaption>Despesas por Categoria</figcaption>
+                <p>[Espaço reservado para grafíco de pizza]</p>
+            </figure>
+        </section>
+        <!--Aqui o conteúdo é dividido em dois ARTICLE,cada um com sua própria TFOOT de total-->
+        <section id="contas" aria-labelledby="contas-titulo">
+                <h2 id="contas-titulo">Contas a Pagar e Receber</h2>
+                <article>
+                    <h3>A Pagar</h3>
+                    <table>
+                        <caption>Contas a Pagar Pendentes</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Descrição</th>
+                                <th scope="col">Vencimento</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Fornecedor de Materia Prima</td>
+                                <td>20/07/2026</td>
+                                <td>R$7000,00</td>
+                            </tr>
+                            <tr>
+                                <td> Folha de Pagamento</td>
+                                <td>05/08/2026</td>
+                                <td>R$40.000,00</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2">Total a Pagar</td>
+                                <td>R$47.000,00</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </article>
+                <article>
+                    <h3>A Receber</h3>
+                    <table>
+                        <caption>Contas a Receber pendentes</caption>
+                    </table>
+                </article>
+        </section>
+    </main>
+</body>
+</html>
